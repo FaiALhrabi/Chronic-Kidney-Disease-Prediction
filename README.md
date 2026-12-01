@@ -74,7 +74,7 @@ Random Forest achieved the highest performance, correctly classifying all 120 ob
 
 | File | Description |
 |---|---|
-| FM_Project_Template-T261.ipynb | Complete analysis and machine learning implementation |
+| FM_Project_GitHub_Public.ipynb | Complete analysis and machine learning implementation |
 | chronic_kidney_disease.arff | Original dataset |
 | chronic_kidney_disease.csv | Dataset in CSV format |
 | README.md | Project documentation |
